@@ -1,0 +1,22 @@
+{
+  "Python": ["python"],
+  "SQL": ["sql", "mysql", "ssms"],
+  "Java": ["java", "jakarta ee"],
+  "JavaScript": ["javascript", "typescript"],
+  "PHP": ["php"],
+  "C++": ["c++"],
+  "Web development": ["web development", "web applications", "html", "css"],
+  "Mobile development": ["mobile development", "mobile apps", "flutter", "android"],
+  "Linux": ["linux"],
+  "Git": ["git", "github"],
+  "CI/CD": ["ci/cd", "continuous integration", "continuous deployment", "jenkins"],
+  "Cloud development": ["cloud-based development", "cloud development", "aws", "azure", "gcp"],
+  "Networking": ["network setup", "networking", "tcp/ip"],
+  "Power BI": ["power bi"],
+  "Excel": ["excel"],
+  "Microsoft Office": ["microsoft office", "ms office"],
+  "Vulnerability assessment": ["vulnerability assessment", "vulnerability management", "penetration testing"],
+  "Compliance": ["compliance", "popia", "iso 27001"],
+  "Risk management": ["risk management", "risk assessment", "risk register"],
+  "IT audit": ["it audit", "audit evidence", "cobit"]
+}

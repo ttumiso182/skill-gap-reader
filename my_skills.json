@@ -1,0 +1,20 @@
+{
+  "Python": "have",
+  "SQL": "have",
+  "Java": "have",
+  "Mobile development": "have",
+  "Git": "have",
+  "Microsoft Office": "have",
+  "Excel": "have",
+  "JavaScript": "partial",
+  "PHP": "partial",
+  "Web development": "partial",
+  "Linux": "partial",
+  "Networking": "partial",
+  "Vulnerability assessment": "partial",
+  "Compliance": "partial",
+  "Cloud development": "gap",
+  "CI/CD": "gap",
+  "C++": "gap",
+  "Power BI": "gap"
+}
